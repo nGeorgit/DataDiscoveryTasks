@@ -49,4 +49,4 @@ This will launch:
 * Live terminal view
 ![Live terminal view](screenshots/terminal.png) 
 * Data Visualization
- ![Data Visualization](screenshots/dataVis.png) |
+ ![Data Visualization](screenshots/dataVis.png) 
