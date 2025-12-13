@@ -42,3 +42,11 @@ This will launch:
 *   `DataEditingPipeline/`: Core Python algorithms and CSV data.
 *   `VisualApp/`: React Frontend and FastAPI Backend.
 *   `venv/`: Virtual environment (created by setup).
+
+## 📸 Screenshots
+
+
+* Live terminal view
+![Live terminal view](screenshots/terminal.png) 
+* Data Visualization
+ ![Data Visualization](screenshots/dataVis.png) |
